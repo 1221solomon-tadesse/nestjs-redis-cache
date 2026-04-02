@@ -19,7 +19,7 @@ export class RedisService implements OnModuleInit, OnModuleDestroy {
   async get(key: string) {
     return this.client.get(key);
   }
-
+  //time to live...ttl
   async set(key: string, value: string, ttl?: number) {
     if (ttl) {
       return this.client.set(key, value, 'EX', ttl);
